@@ -1,0 +1,85 @@
+.cosmicSection {
+  height: 320px;
+  flex: 0 0 auto;
+  padding: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cosmicContainer {
+  border-radius: 12px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: inset 0 0 5px 1px rgba(255, 255, 255, 0.1);
+}
+
+.cosmicHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px 12px 12px;
+}
+
+.cosmicTitle {
+  font-size: 11px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cosmicMenu {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.cosmicMenu:hover {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.cosmicVisualization {
+  background: rgba(111, 92, 230, 0.1);
+  border: 1px solid rgba(111, 92, 230, 0.2);
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.cosmicSvg {
+  filter: drop-shadow(0 0 8px rgba(147, 112, 219, 0.3));
+}
+
+.stats {
+  text-align: left;
+  padding: 0 12px;
+}
+
+.statsNumber {
+  font-size: 24px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2px;
+}
+
+.statsLabel {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 4px;
+}
+
+.statsChange {
+  font-size: 11px;
+  color: #00b894;
+  font-weight: 500;
+}

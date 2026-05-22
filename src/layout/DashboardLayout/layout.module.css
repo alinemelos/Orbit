@@ -1,0 +1,26 @@
+.layoutContainer {
+  display: flex;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.contentWrapper {
+  flex: 1;
+  margin-left: 250px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.collapsed {
+  margin-left: 80px;
+}
+
+.header {
+  top: 0;
+}
+
+.mainContent {
+  padding: 24px;
+  overflow-y: auto;
+}

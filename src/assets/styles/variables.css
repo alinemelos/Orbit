@@ -1,0 +1,58 @@
+:root {
+  /* ===== Backgrounds ===== */
+  --bg-primary: #050816;
+  --bg-secondary: #0a1023;
+  --bg-sidebar: #070b1b;
+  --bg-card: #0d1530;
+  --bg-card-hover: #111b3d;
+  --bg-glass: rgba(18, 27, 58, 0.72);
+
+  /* ===== Main Brand Colors ===== */
+  --primary: #8b5cf6;
+  --primary-light: #a78bfa;
+  --primary-dark: #6d28d9;
+
+  --secondary: #5b8cff;
+  --secondary-light: #7aa2ff;
+
+  /* ===== Accent Colors ===== */
+  --accent-pink: #d946ef;
+  --accent-cyan: #22d3ee;
+  --accent-blue: #3b82f6;
+
+  /* ===== Status Colors ===== */
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  /* ===== Text Colors ===== */
+  --text-primary: #f5f7ff;
+  --text-secondary: #b8c0d9;
+  --text-muted: #7e89ac;
+
+  /* ===== Borders ===== */
+  --border-primary: rgba(139, 92, 246, 0.18);
+  --border-secondary: rgba(255, 255, 255, 0.06);
+
+  /* ===== Shadows & Glow ===== */
+  --shadow-primary: 0 0 30px rgba(139, 92, 246, 0.18);
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.45);
+
+  /* ===== Gradients ===== */
+  --gradient-primary: linear-gradient(135deg, #8b5cf6 0%, #5b8cff 100%);
+
+  --gradient-card: linear-gradient(
+    180deg,
+    rgba(17, 24, 52, 0.95) 0%,
+    rgba(10, 16, 35, 0.95) 100%
+  );
+
+  --gradient-sidebar: linear-gradient(180deg, #070b1b 0%, #050816 100%);
+
+  --gradient-glow: radial-gradient(
+    circle,
+    rgba(139, 92, 246, 0.35) 0%,
+    rgba(91, 140, 255, 0.08) 60%,
+    transparent 100%
+  );
+}
